@@ -1,0 +1,29 @@
+{
+  "ntfy_topic": "my_scaner_77",
+  "timeframe": "5m",
+  "single_stock": "QQQ",
+  "scan_watchlist": true,
+  "watchlist": ["QQQ", "NVDA", "AAPL", "MSFT", "AMZN", "META", "GOOGL", "TSLA", "AVGO", "AMD"],
+  "indicators": {
+    "ema_fast": 9,
+    "ema_slow": 21,
+    "ema_trend": 50,
+    "use_ema_trend_filter": true,
+    "macd_fast": 12,
+    "macd_slow": 26,
+    "macd_signal": 9,
+    "require_macd_above_zero": true,
+    "rsi_period": 14,
+    "rsi_buy_min": 52,
+    "rsi_buy_max": 68,
+    "rsi_sell_min": 32,
+    "rsi_sell_max": 48
+  },
+  "price_alerts": [
+    {
+      "symbol": "QQQ",
+      "above": 99999,
+      "below": 1
+    }
+  ]
+}
